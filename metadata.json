@@ -1,0 +1,6 @@
+{
+  "name": "Медицинская клиника — Наши врачи",
+  "description": "Официальный сайт медицинской клиники. Каталог врачей, фильтрация по специализациям, запись на прием и бесплатная консультация.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
